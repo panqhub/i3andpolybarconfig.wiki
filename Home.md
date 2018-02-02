@@ -82,7 +82,7 @@ yaourt -S i3lock-fancy-git
 但因为改锁屏方式进行了一些图像处理，所以比较费事，从你按下锁屏热键到锁上屏需要3s左右的时间，如果你不能忍受这个速度，那么你可以直接使用i3lock。
 在我的配置中，绑定了i3lock-fancy的锁屏快捷键为$mod+l，并设置好了定时自动锁屏，你可以自行修改。
 
-17. 安装oh my zsh
+15. 安装oh my zsh
 ```
 pacman -S oh-my-zsh-git
 ```

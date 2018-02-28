@@ -10,7 +10,7 @@ pacman -S xorg-server xorg-xinit
 如果想从xinit启动i3，那么就装上xorg-xinit，如果你想通过显示管理器启动，那么可以不装（本教程展示用xinit启动的方式，用显示管理器也差不多一样）
 2. 安装依赖zsh、xfce4-terminal、feh、compton
 zsh是个人推荐使用的shell，如果你想用默认的shell，这个可以不装
-terminal这里用的是xfce4-terminal，个人建议用它，不过有一个小问题，使用ranger预览图片的时候会卡图片的显示缓存
+terminal个人建议初学者使用xfce4-terminal，因为它提供GUI的方式配置终端。
 feh用来设置背景图的
 compton用来透明，这个必须装，因为polybar也依赖它
 i3-gaps是i3wm的一个分支，提供窗口间隙设置等特性
